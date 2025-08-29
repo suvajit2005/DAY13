@@ -1,0 +1,32 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 10px;
+    border-radius: 5px;
+    height: 100vh;
+    width: auto;
+    text-align: center;
+}
+.random{
+    background-color: azure;
+    height: 20vh;
+     text-align: center;
+     display: flex;
+      justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    border: 1px;
+    border-color: chartreuse;
+}
+#quotes{
+    color: black;
+}
